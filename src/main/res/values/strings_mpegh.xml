@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Software License for The Fraunhofer FDK MPEG-H Software
+
+Copyright (c) 2020 - 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten
+Forschung e.V. and Contributors
+All rights reserved.
+
+1. INTRODUCTION
+
+The "Fraunhofer FDK MPEG-H Software" is software that implements the ISO/MPEG
+MPEG-H 3D Audio standard for digital audio or related system features. Patent
+licenses for necessary patent claims for the Fraunhofer FDK MPEG-H Software
+(including those of Fraunhofer), for the use in commercial products and
+services, may be obtained from the respective patent owners individually and/or
+from Via LA (www.via-la.com).
+
+Fraunhofer supports the development of MPEG-H products and services by offering
+additional software, documentation, and technical advice. In addition, it
+operates the MPEG-H Trademark Program to ease interoperability testing of end-
+products. Please visit www.mpegh.com for more information.
+
+2. COPYRIGHT LICENSE
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted without payment of copyright license fees provided that you
+satisfy the following conditions:
+
+* You must retain the complete text of this software license in redistributions
+of the Fraunhofer FDK MPEG-H Software or your modifications thereto in source
+code form.
+
+* You must retain the complete text of this software license in the
+documentation and/or other materials provided with redistributions of
+the Fraunhofer FDK MPEG-H Software or your modifications thereto in binary form.
+You must make available free of charge copies of the complete source code of
+the Fraunhofer FDK MPEG-H Software and your modifications thereto to recipients
+of copies in binary form.
+
+* The name of Fraunhofer may not be used to endorse or promote products derived
+from the Fraunhofer FDK MPEG-H Software without prior written permission.
+
+* You may not charge copyright license fees for anyone to use, copy or
+distribute the Fraunhofer FDK MPEG-H Software or your modifications thereto.
+
+* Your modified versions of the Fraunhofer FDK MPEG-H Software must carry
+prominent notices stating that you changed the software and the date of any
+change. For modified versions of the Fraunhofer FDK MPEG-H Software, the term
+"Fraunhofer FDK MPEG-H Software" must be replaced by the term "Third-Party
+Modified Version of the Fraunhofer FDK MPEG-H Software".
+
+3. No PATENT LICENSE
+
+NO EXPRESS OR IMPLIED LICENSES TO ANY PATENT CLAIMS, including without
+limitation the patents of Fraunhofer, ARE GRANTED BY THIS SOFTWARE LICENSE.
+Fraunhofer provides no warranty of patent non-infringement with respect to this
+software. You may use this Fraunhofer FDK MPEG-H Software or modifications
+thereto only for purposes that are authorized by appropriate patent licenses.
+
+4. DISCLAIMER
+
+This Fraunhofer FDK MPEG-H Software is provided by Fraunhofer on behalf of the
+copyright holders and contributors "AS IS" and WITHOUT ANY EXPRESS OR IMPLIED
+WARRANTIES, including but not limited to the implied warranties of
+merchantability and fitness for a particular purpose. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE for any direct, indirect,
+incidental, special, exemplary, or consequential damages, including but not
+limited to procurement of substitute goods or services; loss of use, data, or
+profits, or business interruption, however caused and on any theory of
+liability, whether in contract, strict liability, or tort (including
+negligence), arising in any way out of the use of this software, even if
+advised of the possibility of such damage.
+
+5. CONTACT INFORMATION
+
+Fraunhofer Institute for Integrated Circuits IIS
+Attention: Division Audio and Media Technologies - MPEG-H FDK
+Am Wolfsmantel 33
+91058 Erlangen, Germany
+www.iis.fraunhofer.de/amm
+amm-info@iis.fraunhofer.de
+-->
+<resources>
+  <string name="mpegh_button_text" translatable="false">&lt;&lt;H&gt;&gt;</string>
+  <string name="mpegh_audio_language_settings" translatable="false">MPEG-H Audio language settings</string>
+  <string name="mpegh_label_language_settings" translatable="false">MPEG-H Label language settings</string>
+  <string name="mpegh_accessibility_mode_settings" translatable="false">MPEG-H Accessibility mode settings</string>
+  <string name="mpegh_target_level_settings" translatable="false">MPEG-H Target level settings</string>
+  <string name="mpegh_drc_settings" translatable="false">MPEG-H DRC settings</string>
+  <string name="mpegh_album_mode_settings" translatable="false">MPEG-H DRC Album mode</string>
+  <string name="mpegh_boost_factor_settings" translatable="false">MPEG-H DRC Boost factor</string>
+  <string name="mpegh_compress_factor_settings" translatable="false">MPEG-H DRC Attenuation factor</string>
+  <string name="mpegh_webview_scaling_factor_settings" translatable="false">MPEG-H WebView Scaling factor</string>
+  <string name="mpegh_reset_persistency_cache" translatable="false">MPEG-H Persistency Cache reset</string>
+  <string name="mpegh_reset_settings" translatable="false">MPEG-H Settings reset</string>
+
+  <string name="mpegh_set_boost_factor_settings_dlg_msg" translatable="false">Set the DRC Boost factor:</string>
+  <string name="mpegh_set_compress_factor_settings_dlg_msg" translatable="false">Set the DRC Attenuation factor:</string>
+  <string name="mpegh_adjust_webview_scaling_factor_settings_dlg_msg" translatable="false">Adjust WebView Scaling factor:</string>
+  <string name="mpegh_reset_persistency_cache_dlg_msg" translatable="false">Do you really want to clear the MPEG-H persistency cache?</string>
+  <string name="mpegh_reset_settings_dlg_msg" translatable="false">Do you want to set the MPEG-H Settings to their respective Default values?</string>
+
+  <string name="preferences_mpegh_target_device" translatable="false">mpegh_target_device_setting</string>
+  <string name="preferences_mpegh_drc_effect" translatable="false">mpegh_drc_setting</string>
+  <string name="preferences_mpegh_album_mode" translatable="false">mpegh_album_mode</string>
+  <string name="preferences_mpegh_boost_factor" translatable="false">mpegh_boost_factor</string>
+  <string name="preferences_mpegh_compress_factor" translatable="false">mpegh_compress_factor</string>
+
+  <string name="ok" translatable="false">OK</string>
+  <string name="cancel" translatable="false">Cancel</string>
+
+  <string name="English" translatable="false">English</string>
+  <string name="German" translatable="false">German</string>
+  <string name="French" translatable="false">French</string>
+  <string name="Portuguese" translatable="false">Portuguese</string>
+  <string name="Norwegian" translatable="false">Norwegian</string>
+  <string name="Chinese" translatable="false">Chinese</string>
+  <string name="Spanish" translatable="false">Spanish</string>
+  <string name="Italian" translatable="false">Italian</string>
+  <string name="Korean" translatable="false">Korean</string>
+  <string name="Russian" translatable="false">Russian</string>
+  <string name="Japanese" translatable="false">Japanese</string>
+  <string name="Swedish" translatable="false">Swedish</string>
+  <string name="Dutch" translatable="false">Dutch</string>
+
+  <string name="Accessibility_None" translatable="false">None</string>
+  <string name="Accessibility_VisualImpaired" translatable="false">Visual Impaired</string>
+  <string name="Accessibility_LightHearingImpaired" translatable="false">Light Hearing Impaired</string>
+  <string name="Accessibility_HeavyHearingImpaired" translatable="false">Heavy Hearing Impaired</string>
+  <string name="Accessibility_VisualHearingImpaired" translatable="false">Visual And Hearing Impaired</string>
+
+  <string name="TargetDevice_AVR" translatable="false">AVR</string>
+  <string name="TargetDevice_TV" translatable="false">TV</string>
+  <string name="TargetDevice_Mobile" translatable="false">Mobile</string>
+  <string name="TargetDevice_Default" translatable="false">Decoder Default</string>
+
+  <string name="DRCEffect_Default" translatable="false">Default</string>
+  <string name="DRCEffect_Off" translatable="false">Off</string>
+  <string name="DRCEffect_None" translatable="false">None</string>
+  <string name="DRCEffect_LateNight" translatable="false">Late Night</string>
+  <string name="DRCEffect_Noisy" translatable="false">Noisy Environment</string>
+  <string name="DRCEffect_LimitedPlaybackRange" translatable="false">Limited Playback Range</string>
+  <string name="DRCEffect_LowPlaybackLevel" translatable="false">Low Playback Level</string>
+  <string name="DRCEffect_Dialog" translatable="false">Dialog Enhancement</string>
+  <string name="DRCEffect_General" translatable="false">General Compression</string>
+
+  <string name="application_webview_url" translatable="false">https://appassets.androidplatform.net/assets/mpeg-h-browser-ui/index.html</string>
+  <string name="error_webview_load_error" translatable="false">Error occurred while loading WebView:\n%1$s</string>
+</resources>
